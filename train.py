@@ -37,48 +37,38 @@ def gae_advantages(rews, vals, last_val, gamma=0.99, lam=0.97):
     return adv
 
 class RunningMeanStd:
-    # count表示当前这套 mean/var 背后有多少数据，因此应该给它们多大权重。
-    # 目前的 mean=0、var=1 几乎不可信，只给它们极小的权重。
-    # 不要让权重完全等于零，避免第一条数据把方差直接更新成 0，导致归一化时除以接近 0 而数值爆炸。
+
     def __init__(self, shape, epsilon=1e-4):
-        self.mean  = np.zeros(shape, dtype=np.float64)   # 各维度均值
-        self.var   = np.ones(shape,  dtype=np.float64)   # 各维度方差
+        self.mean  = np.zeros(shape, dtype=np.float64)   
+        self.var   = np.ones(shape,  dtype=np.float64)  
         self.count = epsilon                         
 
-    def update(self, x):                                 # x: 一条观测 (obs_dim,)
-        # float32：4 字节，约保留 7 位有效数字，更快、更省显存，适合神经网络计算。
-        # float64：8 字节，约保留 15–16 位有效数字，统计累计更准确，但更占内存。
-        x = np.asarray(x, dtype=np.float64) # 把输入转成 NumPy 数组和 float64。使用 float64 是为了减少长期累计统计时的数值误差。
+    def update(self, x):                                
+        x = np.asarray(x, dtype=np.float64) 
         delta = x - self.mean
-        tot   = self.count + 1.0 # count 既是已有样本数，也就是旧统计量的权重；新 observation 的权重是 1。
-        self.mean = self.mean + delta / tot   # 更新均值(增量均值公式)
-        self.var  = (self.var * self.count + delta**2 * self.count / tot) / tot  # 更新方差
+        tot   = self.count + 1.0 
+        self.mean = self.mean + delta / tot 
+        self.var  = (self.var * self.count + delta**2 * self.count / tot) / tot  
         self.count = tot
 
-    def normalize(self, x, clip=10.0):                   # (x-mean)/std
+    def normalize(self, x, clip=10.0):                 
         z = (np.asarray(x, dtype=np.float64) - self.mean) / np.sqrt(self.var + 1e-8)
-        # 这样偶然出现的异常 observation 不会给网络造成巨大输入。
-        return np.clip(z, -clip, clip).astype(np.float32) # np.clip 把异常大的值截断到 [-10, 10]，最后转换为 float32，与 PyTorch 网络通常使用的参数类型保持一致。
-
-    # mean=100、std=20 存在 RunningMeanStd 里，不在神经网络权重里。如果重启后没有加载它，新的对象会恢复初始值：mean=0、std=1。
+        return np.clip(z, -clip, clip).astype(np.float32) 
+    
     def save(self, path):
-        np.savez(path, mean=self.mean, var=self.var, count=self.count) # np.savez 把多个数组打包进一个 .npz 文件
+        np.savez(path, mean=self.mean, var=self.var, count=self.count) 
 
-    # 程序关闭后，把训练时算出的均值和方差重新找回来。也就是下次运行时恢复这套规则
-    # 普通类方法一般需要 self，但 load() 的目的正是“从文件创建一个对象”，此时还没有 rms，所以用 @staticmethod，直接通过类调用：rms = RunningMeanStd.load("obs_rms.npz")
-    # 它会在内部新建一个 RunningMeanStd 对象、填入保存的数据，然后返回这个对象。
     @staticmethod
     def load(path):                                     
-        d = np.load(path) # 读取文件
-        r = RunningMeanStd(d['mean'].shape) # 根据已保存均值的维度，先创建一个相同尺寸的空统计对象(会执行 __init__())，供下一步填入保存的 mean/var/count。
-        r.mean, r.var, r.count = d['mean'], d['var'], float(d['count']) # float(...) 把读取出的 NumPy 数值转换成普通的 Python 小数，作为 count 使用。
+        d = np.load(path) 
+        r = RunningMeanStd(d['mean'].shape) 
+        r.mean, r.var, r.count = d['mean'], d['var'], float(d['count']) 
         return r
     
 # %% 
 def train(env_name='CartPole-v1', hidden_sizes=[32], lr=1e-2,  
           epochs=50, batch_size=5000, seed=0, use_rtg=False, use_critic=False, use_gae=False, gamma=0.99, lam=0.97, bootstrap_on_truncate=True, log_std_init=-0.5, v_lr=1e-3, v_iters=80, obs_norm=False, use_wandb=False, wandb_project='vpg-halfcheetah', wandb_entity=None,
-          run_name=None, wandb_tags=None):  # 这四个参数用于控制是否启用 W&B，并设置实验所属项目、运行名称和分类标签。
-
+          run_name=None, wandb_tags=None):  
     if use_gae:
         use_critic = True
     if use_critic:
@@ -132,7 +122,7 @@ def train(env_name='CartPole-v1', hidden_sizes=[32], lr=1e-2,
 
     if use_wandb:
         mode = ('gae' if use_gae else 'baseline' if use_critic else
-                'rtg' if use_rtg else 'reinforce') # 判断当前算法模式，有优先级
+                'rtg' if use_rtg else 'reinforce') 
         wandb.init(project=wandb_project, entity=wandb_entity,
                    name=run_name, tags=wandb_tags,
                    config=dict(env=env_name, mode=mode, hidden=hidden_sizes,
@@ -140,9 +130,9 @@ def train(env_name='CartPole-v1', hidden_sizes=[32], lr=1e-2,
                                batch=batch_size, seed=seed,
                                log_std_init=log_std_init,
                                gamma=gamma, lam=lam, obs_norm=obs_norm,
-                               epochs=epochs)) # 初始化 W&B，并记录实验名称、标签和超参数
-        wandb.define_metric('total_steps') # define_metric()：规定表格列名和使用规则。把 total_steps 注册为自定义步数指标，代表智能体与环境累计交互的总步数。
-        wandb.define_metric('*', step_metric='total_steps') # 规定所有指标（*），如 episode_return、policy_loss 和 value_loss，都使用 total_steps 作为图表横轴
+                               epochs=epochs)) 
+        wandb.define_metric('total_steps') 
+        wandb.define_metric('*', step_metric='total_steps') 
 
     # %% 
     def train_one_epoch(): 
@@ -269,7 +259,7 @@ def train(env_name='CartPole-v1', hidden_sizes=[32], lr=1e-2,
               f"| vloss {L['v_loss']:8.2f} | EV {L['ev']:6.3f} | tstd {L['tstd']:7.2f} "
               f"| gnorm {L['gnorm']:7.2f}")
 
-        if use_wandb: # 每个 epoch 上传一次。
+        if use_wandb: 
             wandb.log({
                 'total_steps': total_steps,
                 'epoch': i,
@@ -284,14 +274,14 @@ def train(env_name='CartPole-v1', hidden_sizes=[32], lr=1e-2,
                 'target_std': L['tstd'],
                 'n_episodes': len(L['rets']),
                 'actor_loss': L['loss'],
-            }) # W&B 会为它们自动创建曲线。
+            }) 
 
     if obs_norm:
         fn = f"obs_rms_{env_name}_lr{lr}_ls{log_std_init}_s{seed}.npz"
         obs_rms.save(fn)
         print(f"[obs_rms] saved -> {fn} | count={obs_rms.count:.0f}")
 
-        if use_wandb: # 上传文件
+        if use_wandb: 
             wandb.save(fn)
 
     torch.save({'policy': logits_net.state_dict(),
@@ -299,7 +289,7 @@ def train(env_name='CartPole-v1', hidden_sizes=[32], lr=1e-2,
                 'obs_dim': obs_dim,
                 'act_dim': act_dim}, f"policy_{run_name}_final.pt")
 
-    if use_wandb: # 结束实验
+    if use_wandb: 
         wandb.finish()       
 
     return rets
@@ -320,12 +310,12 @@ if __name__ == '__main__':
     p.add_argument('--log_std', type=float, default=-0.5)
     p.add_argument('--vlr',     type=float, default=1e-3)
     p.add_argument('--viters',  type=int,   default=80)
-    p.add_argument('--obs_norm', action='store_true') # action='store_true' 表示把 --obs_norm 设置成一个布尔开关。命令行里遇到这个参数时要执行什么操作。store_true 就是“发现它，就保存为 True”。
-    p.add_argument('--wandb',   action='store_true') # 是否调用wandb
-    p.add_argument('--project', type=str, default='vpg-halfcheetah') # 设置 W&B 项目名
-    p.add_argument('--entity',  type=str, default=None) # 设置项目归属
-    p.add_argument('--name',    type=str, default=None) # 本次 run 的名称；不指定时由 W&B 自动生成。
-    p.add_argument('--tags',    type=str, nargs='*', default=None) # 接收零个或多个标签
+    p.add_argument('--obs_norm', action='store_true') 
+    p.add_argument('--wandb',   action='store_true') 
+    p.add_argument('--project', type=str, default='vpg-halfcheetah') 
+    p.add_argument('--entity',  type=str, default=None) 
+    p.add_argument('--name',    type=str, default=None) 
+    p.add_argument('--tags',    type=str, nargs='*', default=None) 
     args = p.parse_args() 
 
 
@@ -333,8 +323,8 @@ if __name__ == '__main__':
              'rtg':       dict(use_rtg=True),
              'baseline':  dict(use_critic=True),
              'gae':       dict(use_gae=True)}[args.mode] 
-    env_short = args.env.split('-')[0].lower()[:8] # 提取环境名第一个 - 前的部分，转为小写并截取前 8 个字符
-    # 如果命令行提供了 --name，直接使用用户给出的名称。如果没有提供，就自动拼接一个名称。
+    env_short = args.env.split('-')[0].lower()[:8] 
+
     run_name = args.name or (
         f"vpg-{env_short}-{'norm' if args.obs_norm else 'raw'}"
         f"-{args.mode}-lr{args.lr:g}-ls{args.log_std:g}-b{args.batch}-s{args.seed}")
