@@ -1,0 +1,6 @@
+/Users/apple/Desktop/vpg-from-scratch/vpg_mujoco.py:141: UserWarning: Creating a tensor from a list of numpy.ndarrays is extremely slow. Please consider converting the list to a single numpy.ndarray with numpy.array() before converting to a tensor. (Triggered internally at /Users/runner/work/pytorch/pytorch/torch/csrc/utils/tensor_new.cpp:256.)
+  obs_t = torch.as_tensor(batch_obs, dtype=torch.float32)
+ep   0 | ret   -306.2 ±  66.4 | len 1000.0 | ent  5.514 | kl  0.0932 | vloss    77.65 | EV -0.004 | tstd    6.36 | gnorm    0.17
+ep   1 | ret   -272.1 ±  70.9 | len 1000.0 | ent  5.502 | kl  0.0583 | vloss    39.89 | EV  0.055 | tstd    6.15 | gnorm    0.18
+ep   2 | ret   -238.3 ±  63.8 | len 1000.0 | ent  5.486 | kl  0.0528 | vloss    31.70 | EV  0.273 | tstd    6.82 | gnorm    0.15
+ep   3 | ret   -247.0 ±  66.3 | len 1000.0 | ent  5.471 | kl  0.0433 | vloss    26.15 | EV  0.456 | tstd    7.21 | gnorm    0.15

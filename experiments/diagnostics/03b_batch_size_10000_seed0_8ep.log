@@ -1,0 +1,10 @@
+/Users/apple/Desktop/vpg-from-scratch/vpg_mujoco.py:141: UserWarning: Creating a tensor from a list of numpy.ndarrays is extremely slow. Please consider converting the list to a single numpy.ndarray with numpy.array() before converting to a tensor. (Triggered internally at /Users/runner/work/pytorch/pytorch/torch/csrc/utils/tensor_new.cpp:256.)
+  obs_t = torch.as_tensor(batch_obs, dtype=torch.float32)
+ep   0 | ret   -305.4 ±  63.1 | len 1000.0 | ent  5.514 | kl  0.0962 | vloss    72.87 | EV -0.005 | tstd    6.17 | gnorm    0.23
+ep   1 | ret   -290.6 ±  57.0 | len 1000.0 | ent  5.514 | kl  0.0860 | vloss    44.11 | EV  0.049 | tstd    6.08 | gnorm    0.27
+ep   2 | ret   -249.0 ±  66.4 | len 1000.0 | ent  5.510 | kl  0.0635 | vloss    32.48 | EV  0.293 | tstd    7.14 | gnorm    0.24
+ep   3 | ret   -267.6 ±  59.2 | len 1000.0 | ent  5.501 | kl  0.0368 | vloss    27.96 | EV  0.448 | tstd    7.29 | gnorm    0.23
+ep   4 | ret   -288.2 ±  70.4 | len 1000.0 | ent  5.491 | kl  0.0268 | vloss    27.85 | EV  0.548 | tstd    8.02 | gnorm    0.23
+ep   5 | ret   -305.3 ±  51.2 | len 1000.0 | ent  5.481 | kl  0.0329 | vloss    21.46 | EV  0.625 | tstd    7.81 | gnorm    0.25
+ep   6 | ret   -295.6 ±  53.9 | len 1000.0 | ent  5.471 | kl  0.0315 | vloss    21.92 | EV  0.655 | tstd    8.12 | gnorm    0.23
+ep   7 | ret   -284.9 ±  70.4 | len 1000.0 | ent  5.459 | kl  0.0307 | vloss    18.91 | EV  0.690 | tstd    8.04 | gnorm    0.23

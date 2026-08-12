@@ -1,0 +1,245 @@
+wandb: [wandb.login()] Loaded credentials for https://api.wandb.ai from /Users/apple/.netrc.
+wandb: Currently logged in as: xuzechen (xuzechen-university-of-california-berkeley) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
+wandb: setting up run abru6y2u
+wandb: Tracking run with wandb version 0.28.1
+wandb: Run data is saved locally in /Users/apple/Desktop/vpg-from-scratch/wandb/run-20260811_193721-abru6y2u
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run vpg-halfchee-norm-gae-lr0.003-ls-0.5-b5000-s2
+wandb: ⭐️ View project at https://wandb.ai/xuzechen-university-of-california-berkeley/vpg-halfcheetah
+wandb: 🚀 View run at https://wandb.ai/xuzechen-university-of-california-berkeley/vpg-halfcheetah/runs/abru6y2u
+ep   0 | ret   -365.0 ±  60.3 | len 1000.0 | ent  5.514 | kl  0.0260 | vloss   103.16 | EV -0.007 | tstd    6.65 | gnorm    0.21
+ep   1 | ret   -269.1 ±  46.0 | len 1000.0 | ent  5.514 | kl  0.0177 | vloss    57.38 | EV  0.044 | tstd    7.09 | gnorm    0.21
+ep   2 | ret   -257.7 ±  65.5 | len 1000.0 | ent  5.512 | kl  0.0097 | vloss    45.22 | EV  0.172 | tstd    6.90 | gnorm    0.21
+ep   3 | ret   -252.4 ±  71.0 | len 1000.0 | ent  5.505 | kl  0.0078 | vloss    43.59 | EV  0.146 | tstd    7.17 | gnorm    0.22
+ep   4 | ret   -149.5 ±  49.1 | len 1000.0 | ent  5.494 | kl  0.0011 | vloss    27.55 | EV  0.221 | tstd    6.21 | gnorm    0.18
+ep   5 | ret   -216.5 ±  44.3 | len 1000.0 | ent  5.484 | kl  0.0032 | vloss    25.68 | EV  0.272 | tstd    6.03 | gnorm    0.19
+ep   6 | ret   -201.9 ±  53.6 | len 1000.0 | ent  5.475 | kl  0.0047 | vloss    33.65 | EV  0.311 | tstd    7.24 | gnorm    0.18
+ep   7 | ret   -199.4 ±  42.7 | len 1000.0 | ent  5.467 | kl  0.0043 | vloss    35.14 | EV  0.393 | tstd    7.78 | gnorm    0.18
+ep   8 | ret   -195.6 ±  36.2 | len 1000.0 | ent  5.459 | kl  0.0068 | vloss    20.61 | EV  0.528 | tstd    7.08 | gnorm    0.22
+ep   9 | ret   -165.7 ±  26.5 | len 1000.0 | ent  5.450 | kl  0.0038 | vloss    25.65 | EV  0.517 | tstd    7.52 | gnorm    0.17
+ep  10 | ret   -168.6 ±  21.0 | len 1000.0 | ent  5.443 | kl  0.0055 | vloss    26.12 | EV  0.491 | tstd    7.30 | gnorm    0.18
+ep  11 | ret   -179.1 ±  72.6 | len 1000.0 | ent  5.434 | kl  0.0034 | vloss    20.06 | EV  0.509 | tstd    6.53 | gnorm    0.15
+ep  12 | ret   -153.1 ±  41.3 | len 1000.0 | ent  5.425 | kl  0.0024 | vloss    21.63 | EV  0.586 | tstd    7.35 | gnorm    0.22
+ep  13 | ret   -159.7 ±  59.3 | len 1000.0 | ent  5.416 | kl  0.0028 | vloss    28.43 | EV  0.503 | tstd    7.69 | gnorm    0.22
+ep  14 | ret   -100.8 ±  59.0 | len 1000.0 | ent  5.407 | kl  0.0036 | vloss    26.88 | EV  0.641 | tstd    8.94 | gnorm    0.18
+ep  15 | ret    -75.6 ±  22.2 | len 1000.0 | ent  5.398 | kl  0.0035 | vloss    23.11 | EV  0.601 | tstd    7.75 | gnorm    0.17
+ep  16 | ret   -124.7 ±  55.5 | len 1000.0 | ent  5.390 | kl  0.0039 | vloss    25.31 | EV  0.522 | tstd    7.42 | gnorm    0.19
+ep  17 | ret    -61.7 ±  60.4 | len 1000.0 | ent  5.381 | kl  0.0060 | vloss    29.97 | EV  0.566 | tstd    8.46 | gnorm    0.21
+ep  18 | ret    -80.9 ±  81.5 | len 1000.0 | ent  5.373 | kl  0.0039 | vloss    32.10 | EV  0.563 | tstd    8.70 | gnorm    0.21
+ep  19 | ret    -40.9 ±  60.0 | len 1000.0 | ent  5.366 | kl  0.0077 | vloss    29.30 | EV  0.643 | tstd    9.24 | gnorm    0.23
+ep  20 | ret      0.4 ±  24.0 | len 1000.0 | ent  5.359 | kl  0.0053 | vloss    34.00 | EV  0.684 | tstd   10.60 | gnorm    0.20
+ep  21 | ret     30.3 ±  36.9 | len 1000.0 | ent  5.351 | kl  0.0113 | vloss    35.54 | EV  0.662 | tstd   10.53 | gnorm    0.20
+ep  22 | ret    -37.7 ± 134.0 | len 1000.0 | ent  5.342 | kl  0.0085 | vloss    31.46 | EV  0.851 | tstd   15.42 | gnorm    0.23
+ep  23 | ret     53.4 ± 160.9 | len 1000.0 | ent  5.333 | kl  0.0057 | vloss    48.31 | EV  0.824 | tstd   17.43 | gnorm    0.23
+ep  24 | ret      8.4 ± 186.2 | len 1000.0 | ent  5.325 | kl  0.0100 | vloss    60.52 | EV  0.846 | tstd   20.87 | gnorm    0.23
+ep  25 | ret    126.0 ± 235.5 | len 1000.0 | ent  5.316 | kl  0.0116 | vloss    71.15 | EV  0.858 | tstd   23.87 | gnorm    0.20
+ep  26 | ret    -51.0 ± 212.8 | len 1000.0 | ent  5.308 | kl  0.0099 | vloss    44.61 | EV  0.913 | tstd   25.22 | gnorm    0.25
+ep  27 | ret     64.4 ± 197.3 | len 1000.0 | ent  5.300 | kl  0.0091 | vloss    78.25 | EV  0.836 | tstd   25.23 | gnorm    0.20
+ep  28 | ret    -82.8 ± 243.7 | len 1000.0 | ent  5.292 | kl  0.0069 | vloss    76.97 | EV  0.865 | tstd   26.15 | gnorm    0.27
+ep  29 | ret   -143.0 ± 239.3 | len 1000.0 | ent  5.284 | kl  0.0049 | vloss    68.43 | EV  0.871 | tstd   25.91 | gnorm    0.23
+ep  30 | ret      6.5 ± 364.8 | len 1000.0 | ent  5.277 | kl  0.0039 | vloss    67.79 | EV  0.906 | tstd   32.12 | gnorm    0.22
+ep  31 | ret   -225.8 ±  82.0 | len 1000.0 | ent  5.269 | kl  0.0039 | vloss    55.24 | EV  0.902 | tstd   26.42 | gnorm    0.26
+ep  32 | ret    -74.6 ± 153.8 | len 1000.0 | ent  5.260 | kl  0.0055 | vloss    89.51 | EV  0.897 | tstd   30.78 | gnorm    0.25
+ep  33 | ret   -103.3 ± 199.2 | len 1000.0 | ent  5.252 | kl  0.0053 | vloss    68.68 | EV  0.921 | tstd   32.08 | gnorm    0.22
+ep  34 | ret   -267.1 ± 114.4 | len 1000.0 | ent  5.245 | kl  0.0043 | vloss    51.59 | EV  0.902 | tstd   25.45 | gnorm    0.21
+ep  35 | ret   -145.7 ± 118.3 | len 1000.0 | ent  5.237 | kl  0.0037 | vloss    59.93 | EV  0.921 | tstd   29.19 | gnorm    0.24
+ep  36 | ret    -79.6 ± 158.5 | len 1000.0 | ent  5.229 | kl  0.0048 | vloss    60.25 | EV  0.932 | tstd   31.59 | gnorm    0.26
+ep  37 | ret    165.6 ± 255.9 | len 1000.0 | ent  5.220 | kl  0.0051 | vloss    75.56 | EV  0.929 | tstd   36.39 | gnorm    0.22
+ep  38 | ret    119.8 ± 225.6 | len 1000.0 | ent  5.210 | kl  0.0055 | vloss    86.57 | EV  0.933 | tstd   38.25 | gnorm    0.24
+ep  39 | ret    129.4 ± 303.8 | len 1000.0 | ent  5.201 | kl  0.0059 | vloss    90.92 | EV  0.929 | tstd   37.12 | gnorm    0.24
+ep  40 | ret    245.2 ± 343.1 | len 1000.0 | ent  5.191 | kl  0.0053 | vloss    87.00 | EV  0.943 | tstd   40.81 | gnorm    0.22
+ep  41 | ret    216.3 ± 227.1 | len 1000.0 | ent  5.182 | kl  0.0064 | vloss    89.28 | EV  0.938 | tstd   39.19 | gnorm    0.23
+ep  42 | ret    406.4 ± 245.8 | len 1000.0 | ent  5.173 | kl  0.0117 | vloss    81.11 | EV  0.934 | tstd   35.95 | gnorm    0.26
+ep  43 | ret    205.1 ± 268.9 | len 1000.0 | ent  5.164 | kl  0.0099 | vloss    69.84 | EV  0.930 | tstd   36.31 | gnorm    0.27
+ep  44 | ret    229.1 ± 338.5 | len 1000.0 | ent  5.154 | kl  0.0080 | vloss    88.79 | EV  0.929 | tstd   39.03 | gnorm    0.23
+ep  45 | ret     82.6 ± 333.6 | len 1000.0 | ent  5.144 | kl  0.0092 | vloss    72.34 | EV  0.953 | tstd   41.76 | gnorm    0.25
+ep  46 | ret    338.2 ± 291.2 | len 1000.0 | ent  5.135 | kl  0.0110 | vloss    86.46 | EV  0.942 | tstd   40.42 | gnorm    0.23
+ep  47 | ret    648.5 ± 121.7 | len 1000.0 | ent  5.127 | kl  0.0137 | vloss    84.11 | EV  0.749 | tstd   18.87 | gnorm    0.25
+ep  48 | ret    344.6 ± 252.3 | len 1000.0 | ent  5.118 | kl  0.0085 | vloss    88.32 | EV  0.953 | tstd   44.74 | gnorm    0.24
+ep  49 | ret    682.7 ±  84.2 | len 1000.0 | ent  5.108 | kl  0.0101 | vloss   101.74 | EV  0.796 | tstd   22.87 | gnorm    0.28
+ep  50 | ret    219.9 ± 453.2 | len 1000.0 | ent  5.098 | kl  0.0058 | vloss   102.36 | EV  0.937 | tstd   44.16 | gnorm    0.23
+ep  51 | ret    243.2 ± 338.9 | len 1000.0 | ent  5.086 | kl  0.0060 | vloss    72.39 | EV  0.968 | tstd   48.89 | gnorm    0.29
+ep  52 | ret    405.9 ± 388.6 | len 1000.0 | ent  5.074 | kl  0.0062 | vloss    88.65 | EV  0.958 | tstd   48.80 | gnorm    0.28
+ep  53 | ret    545.9 ± 530.7 | len 1000.0 | ent  5.062 | kl  0.0080 | vloss    95.99 | EV  0.958 | tstd   49.81 | gnorm    0.25
+ep  54 | ret    509.1 ± 389.0 | len 1000.0 | ent  5.049 | kl  0.0081 | vloss   132.63 | EV  0.944 | tstd   50.19 | gnorm    0.22
+ep  55 | ret    508.7 ± 446.6 | len 1000.0 | ent  5.036 | kl  0.0088 | vloss   123.54 | EV  0.955 | tstd   53.89 | gnorm    0.27
+ep  56 | ret    529.6 ± 485.1 | len 1000.0 | ent  5.023 | kl  0.0087 | vloss   119.84 | EV  0.959 | tstd   56.20 | gnorm    0.28
+ep  57 | ret    472.2 ± 381.7 | len 1000.0 | ent  5.009 | kl  0.0118 | vloss   140.71 | EV  0.959 | tstd   60.57 | gnorm    0.27
+ep  58 | ret    651.6 ± 582.3 | len 1000.0 | ent  4.995 | kl  0.0078 | vloss   196.91 | EV  0.934 | tstd   58.67 | gnorm    0.24
+ep  59 | ret    567.4 ± 380.6 | len 1000.0 | ent  4.981 | kl  0.0107 | vloss   183.59 | EV  0.949 | tstd   63.02 | gnorm    0.30
+ep  60 | ret    510.6 ± 655.9 | len 1000.0 | ent  4.968 | kl  0.0074 | vloss   157.89 | EV  0.963 | tstd   68.10 | gnorm    0.27
+ep  61 | ret    142.7 ± 551.2 | len 1000.0 | ent  4.955 | kl  0.0086 | vloss   176.07 | EV  0.947 | tstd   62.55 | gnorm    0.22
+ep  62 | ret    123.2 ± 390.0 | len 1000.0 | ent  4.943 | kl  0.0074 | vloss   136.96 | EV  0.961 | tstd   62.27 | gnorm    0.26
+ep  63 | ret    103.7 ± 272.6 | len 1000.0 | ent  4.932 | kl  0.0064 | vloss   189.73 | EV  0.940 | tstd   59.84 | gnorm    0.30
+ep  64 | ret    611.1 ± 595.1 | len 1000.0 | ent  4.921 | kl  0.0123 | vloss   225.01 | EV  0.944 | tstd   67.62 | gnorm    0.29
+ep  65 | ret    715.6 ± 600.0 | len 1000.0 | ent  4.912 | kl  0.0099 | vloss   169.36 | EV  0.960 | tstd   68.05 | gnorm    0.28
+ep  66 | ret    798.9 ± 420.9 | len 1000.0 | ent  4.901 | kl  0.0122 | vloss   173.60 | EV  0.960 | tstd   69.77 | gnorm    0.26
+ep  67 | ret   1053.5 ± 282.4 | len 1000.0 | ent  4.891 | kl  0.0099 | vloss   208.23 | EV  0.900 | tstd   48.35 | gnorm    0.24
+ep  68 | ret    752.9 ± 561.3 | len 1000.0 | ent  4.880 | kl  0.0065 | vloss   187.62 | EV  0.957 | tstd   68.83 | gnorm    0.21
+ep  69 | ret   1183.5 ± 153.6 | len 1000.0 | ent  4.869 | kl  0.0055 | vloss   172.09 | EV  0.643 | tstd   22.71 | gnorm    0.23
+ep  70 | ret    844.6 ± 538.3 | len 1000.0 | ent  4.859 | kl  0.0056 | vloss   193.75 | EV  0.939 | tstd   58.28 | gnorm    0.28
+ep  71 | ret   1085.2 ± 241.6 | len 1000.0 | ent  4.849 | kl  0.0045 | vloss   182.09 | EV  0.862 | tstd   37.35 | gnorm    0.32
+ep  72 | ret   1035.8 ± 506.4 | len 1000.0 | ent  4.839 | kl  0.0095 | vloss   143.15 | EV  0.955 | tstd   57.24 | gnorm    0.29
+ep  73 | ret    930.1 ± 392.4 | len 1000.0 | ent  4.828 | kl  0.0062 | vloss   229.50 | EV  0.933 | tstd   60.52 | gnorm    0.23
+ep  74 | ret    781.2 ± 514.6 | len 1000.0 | ent  4.817 | kl  0.0080 | vloss   210.15 | EV  0.929 | tstd   58.79 | gnorm    0.31
+ep  75 | ret    606.3 ± 573.2 | len 1000.0 | ent  4.807 | kl  0.0059 | vloss   261.73 | EV  0.939 | tstd   69.25 | gnorm    0.26
+ep  76 | ret    865.7 ± 658.4 | len 1000.0 | ent  4.798 | kl  0.0068 | vloss   267.89 | EV  0.935 | tstd   67.37 | gnorm    0.31
+ep  77 | ret    643.3 ± 451.4 | len 1000.0 | ent  4.788 | kl  0.0131 | vloss   327.02 | EV  0.914 | tstd   63.86 | gnorm    0.32
+ep  78 | ret   1093.9 ± 517.8 | len 1000.0 | ent  4.779 | kl  0.0117 | vloss   250.62 | EV  0.900 | tstd   52.56 | gnorm    0.22
+ep  79 | ret    549.1 ± 627.0 | len 1000.0 | ent  4.770 | kl  0.0086 | vloss   253.18 | EV  0.947 | tstd   71.92 | gnorm    0.27
+ep  80 | ret    985.7 ± 286.9 | len 1000.0 | ent  4.761 | kl  0.0089 | vloss   380.13 | EV  0.837 | tstd   50.08 | gnorm    0.25
+ep  81 | ret    742.2 ± 420.2 | len 1000.0 | ent  4.753 | kl  0.0046 | vloss   300.02 | EV  0.924 | tstd   65.17 | gnorm    0.29
+ep  82 | ret    730.8 ± 531.2 | len 1000.0 | ent  4.744 | kl  0.0047 | vloss   257.90 | EV  0.927 | tstd   62.02 | gnorm    0.34
+ep  83 | ret   1292.9 ± 281.6 | len 1000.0 | ent  4.735 | kl  0.0064 | vloss   305.96 | EV  0.697 | tstd   33.07 | gnorm    0.29
+ep  84 | ret    932.4 ± 454.5 | len 1000.0 | ent  4.725 | kl  0.0076 | vloss   290.37 | EV  0.906 | tstd   57.82 | gnorm    0.27
+ep  85 | ret    988.8 ± 618.8 | len 1000.0 | ent  4.714 | kl  0.0055 | vloss   233.51 | EV  0.950 | tstd   70.81 | gnorm    0.29
+ep  86 | ret    741.6 ± 453.4 | len 1000.0 | ent  4.704 | kl  0.0087 | vloss   267.24 | EV  0.946 | tstd   72.95 | gnorm    0.25
+ep  87 | ret    818.7 ± 482.1 | len 1000.0 | ent  4.694 | kl  0.0049 | vloss   225.76 | EV  0.953 | tstd   71.46 | gnorm    0.25
+ep  88 | ret   1357.0 ± 189.9 | len 1000.0 | ent  4.685 | kl  0.0070 | vloss   210.41 | EV  0.676 | tstd   26.32 | gnorm    0.29
+ep  89 | ret   1201.9 ± 387.9 | len 1000.0 | ent  4.675 | kl  0.0069 | vloss   230.59 | EV  0.920 | tstd   56.19 | gnorm    0.26
+ep  90 | ret    820.1 ± 606.8 | len 1000.0 | ent  4.665 | kl  0.0073 | vloss   200.97 | EV  0.961 | tstd   74.30 | gnorm    0.24
+ep  91 | ret    799.8 ± 583.4 | len 1000.0 | ent  4.654 | kl  0.0066 | vloss   160.89 | EV  0.969 | tstd   74.88 | gnorm    0.38
+ep  92 | ret   1225.3 ±  76.9 | len 1000.0 | ent  4.643 | kl  0.0078 | vloss   115.81 | EV  0.571 | tstd   17.21 | gnorm    0.27
+ep  93 | ret   1266.2 ± 113.2 | len 1000.0 | ent  4.632 | kl  0.0064 | vloss   113.19 | EV  0.594 | tstd   17.52 | gnorm    0.29
+ep  94 | ret   1224.0 ±  98.4 | len 1000.0 | ent  4.620 | kl  0.0072 | vloss   119.83 | EV  0.567 | tstd   17.13 | gnorm    0.27
+ep  95 | ret   1296.5 ± 141.4 | len 1000.0 | ent  4.607 | kl  0.0079 | vloss   131.65 | EV  0.557 | tstd   17.58 | gnorm    0.30
+ep  96 | ret   1192.5 ± 330.4 | len 1000.0 | ent  4.594 | kl  0.0052 | vloss   168.91 | EV  0.901 | tstd   43.66 | gnorm    0.21
+ep  97 | ret   1125.4 ± 463.8 | len 1000.0 | ent  4.582 | kl  0.0068 | vloss   170.96 | EV  0.940 | tstd   55.19 | gnorm    0.24
+ep  98 | ret   1152.7 ± 401.7 | len 1000.0 | ent  4.570 | kl  0.0099 | vloss   157.67 | EV  0.931 | tstd   49.06 | gnorm    0.30
+ep  99 | ret    965.2 ± 514.7 | len 1000.0 | ent  4.558 | kl  0.0067 | vloss   196.05 | EV  0.959 | tstd   72.24 | gnorm    0.31
+ep 100 | ret   1204.5 ± 318.3 | len 1000.0 | ent  4.547 | kl  0.0051 | vloss   213.66 | EV  0.922 | tstd   54.02 | gnorm    0.34
+ep 101 | ret   1491.4 ± 124.6 | len 1000.0 | ent  4.535 | kl  0.0093 | vloss   161.52 | EV  0.653 | tstd   22.13 | gnorm    0.33
+ep 102 | ret   1443.5 ± 108.9 | len 1000.0 | ent  4.523 | kl  0.0116 | vloss   176.95 | EV  0.623 | tstd   22.47 | gnorm    0.36
+ep 103 | ret   1370.0 ± 274.7 | len 1000.0 | ent  4.511 | kl  0.0092 | vloss   231.06 | EV  0.896 | tstd   50.31 | gnorm    0.27
+ep 104 | ret   1120.1 ± 287.3 | len 1000.0 | ent  4.499 | kl  0.0071 | vloss   427.39 | EV  0.898 | tstd   67.98 | gnorm    0.27
+ep 105 | ret   1245.0 ± 420.7 | len 1000.0 | ent  4.486 | kl  0.0066 | vloss   360.46 | EV  0.929 | tstd   74.04 | gnorm    0.37
+ep 106 | ret   1124.7 ± 651.6 | len 1000.0 | ent  4.473 | kl  0.0085 | vloss   304.84 | EV  0.947 | tstd   79.11 | gnorm    0.23
+ep 107 | ret    852.3 ± 621.2 | len 1000.0 | ent  4.462 | kl  0.0070 | vloss   364.24 | EV  0.953 | tstd   90.93 | gnorm    0.32
+ep 108 | ret   1045.1 ± 599.2 | len 1000.0 | ent  4.451 | kl  0.0104 | vloss   362.32 | EV  0.937 | tstd   79.98 | gnorm    0.25
+ep 109 | ret   1042.7 ± 777.8 | len 1000.0 | ent  4.439 | kl  0.0109 | vloss   189.05 | EV  0.972 | tstd   86.24 | gnorm    0.28
+ep 110 | ret   1134.4 ± 567.1 | len 1000.0 | ent  4.429 | kl  0.0121 | vloss   200.33 | EV  0.967 | tstd   80.75 | gnorm    0.25
+ep 111 | ret   1224.2 ± 687.6 | len 1000.0 | ent  4.418 | kl  0.0121 | vloss   185.35 | EV  0.962 | tstd   71.74 | gnorm    0.28
+ep 112 | ret   1537.1 ± 124.5 | len 1000.0 | ent  4.407 | kl  0.0073 | vloss   151.66 | EV  0.581 | tstd   19.89 | gnorm    0.34
+ep 113 | ret   1417.8 ± 228.6 | len 1000.0 | ent  4.395 | kl  0.0040 | vloss   143.34 | EV  0.938 | tstd   50.10 | gnorm    0.35
+ep 114 | ret   1239.0 ± 590.8 | len 1000.0 | ent  4.383 | kl  0.0053 | vloss   168.23 | EV  0.965 | tstd   71.69 | gnorm    0.31
+ep 115 | ret   1455.1 ± 204.0 | len 1000.0 | ent  4.370 | kl  0.0049 | vloss   160.68 | EV  0.897 | tstd   40.86 | gnorm    0.30
+ep 116 | ret   1550.1 ± 168.7 | len 1000.0 | ent  4.358 | kl  0.0079 | vloss   150.94 | EV  0.577 | tstd   19.51 | gnorm    0.28
+ep 117 | ret   1199.4 ± 332.7 | len 1000.0 | ent  4.345 | kl  0.0054 | vloss   218.57 | EV  0.953 | tstd   70.71 | gnorm    0.29
+ep 118 | ret   1189.5 ± 530.4 | len 1000.0 | ent  4.332 | kl  0.0073 | vloss   215.34 | EV  0.963 | tstd   78.74 | gnorm    0.26
+ep 119 | ret   1297.2 ± 357.5 | len 1000.0 | ent  4.320 | kl  0.0057 | vloss   218.15 | EV  0.935 | tstd   60.16 | gnorm    0.27
+ep 120 | ret   1324.7 ± 694.3 | len 1000.0 | ent  4.308 | kl  0.0059 | vloss   205.78 | EV  0.961 | tstd   75.24 | gnorm    0.32
+ep 121 | ret   1742.6 ± 143.9 | len 1000.0 | ent  4.298 | kl  0.0108 | vloss   110.55 | EV  0.451 | tstd   14.76 | gnorm    0.29
+ep 122 | ret   1411.8 ± 789.6 | len 1000.0 | ent  4.287 | kl  0.0109 | vloss   185.22 | EV  0.968 | tstd   79.28 | gnorm    0.32
+ep 123 | ret   1377.6 ± 611.2 | len 1000.0 | ent  4.277 | kl  0.0110 | vloss   250.35 | EV  0.950 | tstd   73.13 | gnorm    0.28
+ep 124 | ret   1454.0 ± 744.2 | len 1000.0 | ent  4.267 | kl  0.0107 | vloss   284.63 | EV  0.952 | tstd   79.82 | gnorm    0.32
+ep 125 | ret   1299.0 ± 411.6 | len 1000.0 | ent  4.254 | kl  0.0146 | vloss   341.48 | EV  0.950 | tstd   85.69 | gnorm    0.36
+ep 126 | ret   1933.6 ± 157.3 | len 1000.0 | ent  4.243 | kl  0.0122 | vloss   185.35 | EV  0.567 | tstd   21.47 | gnorm    0.34
+ep 127 | ret   1524.7 ± 662.7 | len 1000.0 | ent  4.231 | kl  0.0110 | vloss   232.98 | EV  0.960 | tstd   78.89 | gnorm    0.35
+ep 128 | ret   1518.7 ± 559.3 | len 1000.0 | ent  4.220 | kl  0.0153 | vloss   292.81 | EV  0.957 | tstd   84.79 | gnorm    0.33
+ep 129 | ret   1855.7 ±  80.8 | len 1000.0 | ent  4.209 | kl  0.0125 | vloss   221.02 | EV  0.667 | tstd   26.54 | gnorm    0.27
+ep 130 | ret   1805.0 ± 137.9 | len 1000.0 | ent  4.197 | kl  0.0089 | vloss   244.27 | EV  0.716 | tstd   29.96 | gnorm    0.30
+ep 131 | ret   1537.7 ± 682.2 | len 1000.0 | ent  4.186 | kl  0.0065 | vloss   228.61 | EV  0.963 | tstd   81.12 | gnorm    0.24
+ep 132 | ret   1640.8 ± 441.0 | len 1000.0 | ent  4.174 | kl  0.0062 | vloss   259.58 | EV  0.953 | tstd   77.45 | gnorm    0.29
+ep 133 | ret   1830.1 ± 289.2 | len 1000.0 | ent  4.163 | kl  0.0103 | vloss   225.79 | EV  0.918 | tstd   54.54 | gnorm    0.37
+ep 134 | ret   1711.8 ± 384.2 | len 1000.0 | ent  4.151 | kl  0.0103 | vloss   345.36 | EV  0.938 | tstd   76.81 | gnorm    0.36
+ep 135 | ret   1109.1 ± 932.3 | len 1000.0 | ent  4.140 | kl  0.0089 | vloss   309.98 | EV  0.975 | tstd  116.49 | gnorm    0.28
+ep 136 | ret   1156.0 ± 918.4 | len 1000.0 | ent  4.129 | kl  0.0064 | vloss   467.49 | EV  0.957 | tstd  109.73 | gnorm    0.29
+ep 137 | ret    863.1 ± 770.0 | len 1000.0 | ent  4.118 | kl  0.0072 | vloss   368.99 | EV  0.971 | tstd  115.95 | gnorm    0.31
+ep 138 | ret   1755.2 ± 482.4 | len 1000.0 | ent  4.108 | kl  0.0130 | vloss   293.13 | EV  0.943 | tstd   75.66 | gnorm    0.45
+ep 139 | ret   1616.0 ± 685.6 | len 1000.0 | ent  4.099 | kl  0.0158 | vloss   269.14 | EV  0.954 | tstd   80.88 | gnorm    0.35
+ep 140 | ret   1584.1 ± 287.6 | len 1000.0 | ent  4.089 | kl  0.0260 | vloss   340.42 | EV  0.941 | tstd   78.78 | gnorm    0.34
+ep 141 | ret   1374.8 ± 804.6 | len 1000.0 | ent  4.079 | kl  0.0200 | vloss   250.60 | EV  0.972 | tstd  100.32 | gnorm    0.33
+ep 142 | ret   2039.9 ± 109.3 | len 1000.0 | ent  4.068 | kl  0.0352 | vloss   113.93 | EV  0.497 | tstd   15.65 | gnorm    0.38
+ep 143 | ret   2010.1 ±  73.3 | len 1000.0 | ent  4.056 | kl  0.0410 | vloss   120.77 | EV  0.584 | tstd   17.49 | gnorm    0.33
+ep 144 | ret   1866.3 ± 400.5 | len 1000.0 | ent  4.044 | kl  0.0350 | vloss   203.72 | EV  0.955 | tstd   68.78 | gnorm    0.35
+ep 145 | ret    852.9 ± 805.0 | len 1000.0 | ent  4.032 | kl  0.0084 | vloss   374.95 | EV  0.972 | tstd  122.67 | gnorm    0.44
+ep 146 | ret   1895.8 ± 272.1 | len 1000.0 | ent  4.021 | kl  0.0115 | vloss   374.14 | EV  0.800 | tstd   44.80 | gnorm    0.39
+ep 147 | ret   1624.5 ± 625.3 | len 1000.0 | ent  4.011 | kl  0.0137 | vloss   329.20 | EV  0.950 | tstd   83.90 | gnorm    0.35
+ep 148 | ret   1813.1 ± 159.2 | len 1000.0 | ent  4.001 | kl  0.0227 | vloss   400.92 | EV  0.852 | tstd   54.01 | gnorm    0.37
+ep 149 | ret   2078.7 ± 162.1 | len 1000.0 | ent  3.991 | kl  0.0169 | vloss   208.26 | EV  0.641 | tstd   25.11 | gnorm    0.36
+ep 150 | ret   1807.9 ± 603.2 | len 1000.0 | ent  3.982 | kl  0.0193 | vloss   190.83 | EV  0.966 | tstd   78.05 | gnorm    0.36
+ep 151 | ret   1594.5 ± 823.0 | len 1000.0 | ent  3.971 | kl  0.0157 | vloss   176.51 | EV  0.976 | tstd   89.22 | gnorm    0.30
+ep 152 | ret   2054.6 ± 100.4 | len 1000.0 | ent  3.960 | kl  0.0181 | vloss   160.37 | EV  0.526 | tstd   19.19 | gnorm    0.38
+ep 153 | ret   1680.7 ± 794.7 | len 1000.0 | ent  3.948 | kl  0.0150 | vloss   251.34 | EV  0.973 | tstd  100.35 | gnorm    0.34
+ep 154 | ret   2155.9 ± 147.2 | len 1000.0 | ent  3.935 | kl  0.0162 | vloss   225.23 | EV  0.667 | tstd   27.18 | gnorm    0.37
+ep 155 | ret   1752.3 ± 572.0 | len 1000.0 | ent  3.923 | kl  0.0105 | vloss   363.04 | EV  0.956 | tstd   94.55 | gnorm    0.28
+ep 156 | ret    602.0 ± 596.1 | len 1000.0 | ent  3.912 | kl  0.0091 | vloss   522.13 | EV  0.962 | tstd  124.57 | gnorm    0.40
+ep 157 | ret    858.5 ± 861.0 | len 1000.0 | ent  3.901 | kl  0.0132 | vloss   760.01 | EV  0.943 | tstd  123.39 | gnorm    0.40
+ep 158 | ret    884.1 ±1046.8 | len 1000.0 | ent  3.890 | kl  0.0078 | vloss   366.81 | EV  0.975 | tstd  125.49 | gnorm    0.34
+ep 159 | ret   1616.5 ± 950.1 | len 1000.0 | ent  3.880 | kl  0.0128 | vloss   271.65 | EV  0.975 | tstd  110.58 | gnorm    0.41
+ep 160 | ret   1549.4 ± 803.9 | len 1000.0 | ent  3.870 | kl  0.0170 | vloss   588.45 | EV  0.948 | tstd  110.27 | gnorm    0.40
+ep 161 | ret   1171.0 ± 848.6 | len 1000.0 | ent  3.860 | kl  0.0176 | vloss   472.78 | EV  0.968 | tstd  125.31 | gnorm    0.41
+ep 162 | ret   1957.5 ± 537.0 | len 1000.0 | ent  3.849 | kl  0.0255 | vloss   332.45 | EV  0.920 | tstd   67.17 | gnorm    0.37
+ep 163 | ret   1831.1 ± 882.3 | len 1000.0 | ent  3.839 | kl  0.0157 | vloss   237.08 | EV  0.972 | tstd   95.20 | gnorm    0.33
+ep 164 | ret   1487.8 ± 967.9 | len 1000.0 | ent  3.829 | kl  0.0183 | vloss   370.91 | EV  0.973 | tstd  120.98 | gnorm    0.35
+ep 165 | ret   1718.5 ± 586.7 | len 1000.0 | ent  3.819 | kl  0.0135 | vloss   334.25 | EV  0.946 | tstd   82.05 | gnorm    0.39
+ep 166 | ret   1434.8 ±1006.1 | len 1000.0 | ent  3.810 | kl  0.0170 | vloss   288.09 | EV  0.977 | tstd  117.57 | gnorm    0.32
+ep 167 | ret   1458.6 ±1004.8 | len 1000.0 | ent  3.800 | kl  0.0171 | vloss   440.33 | EV  0.963 | tstd  113.62 | gnorm    0.31
+ep 168 | ret   1462.8 ±1014.0 | len 1000.0 | ent  3.792 | kl  0.0226 | vloss   343.74 | EV  0.972 | tstd  115.09 | gnorm    0.40
+ep 169 | ret   1808.3 ± 964.6 | len 1000.0 | ent  3.784 | kl  0.0379 | vloss   222.92 | EV  0.975 | tstd   98.57 | gnorm    0.51
+ep 170 | ret   2266.9 ±  97.6 | len 1000.0 | ent  3.776 | kl  0.0257 | vloss   102.90 | EV  0.465 | tstd   14.58 | gnorm    0.45
+ep 171 | ret   2212.6 ± 234.1 | len 1000.0 | ent  3.767 | kl  0.0310 | vloss   271.43 | EV  0.885 | tstd   50.30 | gnorm    0.29
+ep 172 | ret   1806.0 ± 511.6 | len 1000.0 | ent  3.757 | kl  0.0259 | vloss   545.33 | EV  0.954 | tstd  111.96 | gnorm    0.34
+ep 173 | ret   1972.0 ± 437.6 | len 1000.0 | ent  3.749 | kl  0.0231 | vloss   375.91 | EV  0.947 | tstd   87.44 | gnorm    0.38
+ep 174 | ret   2318.1 ± 105.8 | len 1000.0 | ent  3.741 | kl  0.0183 | vloss   172.63 | EV  0.612 | tstd   21.75 | gnorm    0.39
+ep 175 | ret   1803.5 ± 586.9 | len 1000.0 | ent  3.732 | kl  0.0222 | vloss   430.75 | EV  0.964 | tstd  112.56 | gnorm    0.42
+ep 176 | ret   1345.0 ± 937.1 | len 1000.0 | ent  3.722 | kl  0.0160 | vloss   467.54 | EV  0.971 | tstd  130.32 | gnorm    0.38
+ep 177 | ret   2096.9 ± 545.3 | len 1000.0 | ent  3.712 | kl  0.0149 | vloss   310.40 | EV  0.953 | tstd   83.30 | gnorm    0.44
+ep 178 | ret   1672.3 ± 873.1 | len 1000.0 | ent  3.702 | kl  0.0243 | vloss   403.39 | EV  0.968 | tstd  115.00 | gnorm    0.40
+ep 179 | ret   2327.7 ± 105.4 | len 1000.0 | ent  3.693 | kl  0.0181 | vloss   189.16 | EV  0.641 | tstd   23.55 | gnorm    0.49
+ep 180 | ret   2042.7 ± 424.5 | len 1000.0 | ent  3.683 | kl  0.0171 | vloss   224.80 | EV  0.958 | tstd   75.22 | gnorm    0.33
+ep 181 | ret   1931.6 ± 728.0 | len 1000.0 | ent  3.673 | kl  0.0190 | vloss   150.92 | EV  0.981 | tstd   92.16 | gnorm    0.42
+ep 182 | ret   2023.9 ± 668.9 | len 1000.0 | ent  3.663 | kl  0.0286 | vloss   227.00 | EV  0.971 | tstd   90.05 | gnorm    0.41
+ep 183 | ret   2431.7 ± 100.5 | len 1000.0 | ent  3.653 | kl  0.0515 | vloss    74.32 | EV  0.534 | tstd   13.05 | gnorm    0.62
+ep 184 | ret   2111.6 ± 827.3 | len 1000.0 | ent  3.641 | kl  0.0413 | vloss   206.62 | EV  0.978 | tstd   98.68 | gnorm    0.28
+ep 185 | ret   2035.1 ± 693.5 | len 1000.0 | ent  3.630 | kl  0.0206 | vloss   395.65 | EV  0.953 | tstd   95.61 | gnorm    0.43
+ep 186 | ret    916.6 ±1213.9 | len 1000.0 | ent  3.619 | kl  0.0183 | vloss   458.10 | EV  0.976 | tstd  143.38 | gnorm    0.49
+ep 187 | ret   1103.2 ± 798.1 | len 1000.0 | ent  3.607 | kl  0.0224 | vloss   794.48 | EV  0.950 | tstd  132.22 | gnorm    0.50
+ep 188 | ret   1694.7 ± 887.2 | len 1000.0 | ent  3.597 | kl  0.0298 | vloss   653.55 | EV  0.951 | tstd  118.32 | gnorm    0.43
+ep 189 | ret   2488.9 ± 255.7 | len 1000.0 | ent  3.586 | kl  0.0308 | vloss   388.38 | EV  0.803 | tstd   46.75 | gnorm    0.44
+ep 190 | ret   2266.7 ± 402.0 | len 1000.0 | ent  3.575 | kl  0.0268 | vloss   383.97 | EV  0.836 | tstd   50.31 | gnorm    0.48
+ep 191 | ret   2546.8 ±  94.3 | len 1000.0 | ent  3.563 | kl  0.0202 | vloss   123.09 | EV  0.450 | tstd   16.64 | gnorm    0.38
+ep 192 | ret   2401.2 ± 169.8 | len 1000.0 | ent  3.551 | kl  0.0251 | vloss   228.71 | EV  0.712 | tstd   28.87 | gnorm    0.32
+ep 193 | ret   2522.9 ±  81.1 | len 1000.0 | ent  3.539 | kl  0.0265 | vloss    85.32 | EV  0.622 | tstd   15.36 | gnorm    0.46
+ep 194 | ret   2468.3 ± 146.7 | len 1000.0 | ent  3.525 | kl  0.0300 | vloss   112.20 | EV  0.668 | tstd   18.84 | gnorm    0.38
+ep 195 | ret   2573.1 ±  90.8 | len 1000.0 | ent  3.512 | kl  0.0317 | vloss    78.04 | EV  0.608 | tstd   14.39 | gnorm    0.46
+ep 196 | ret   2690.1 ±  68.4 | len 1000.0 | ent  3.496 | kl  0.0582 | vloss    76.39 | EV  0.603 | tstd   14.10 | gnorm    0.55
+ep 197 | ret   2456.5 ± 309.8 | len 1000.0 | ent  3.482 | kl  0.0457 | vloss   361.42 | EV  0.920 | tstd   69.83 | gnorm    0.40
+ep 198 | ret   2111.9 ± 636.9 | len 1000.0 | ent  3.467 | kl  0.0211 | vloss   513.81 | EV  0.942 | tstd   97.68 | gnorm    0.52
+ep 199 | ret   2073.5 ±1078.2 | len 1000.0 | ent  3.453 | kl  0.0253 | vloss   366.64 | EV  0.972 | tstd  116.79 | gnorm    0.44
+[obs_rms] saved -> obs_rms_HalfCheetah-v5_lr0.003_ls-0.5_s2.npz | count=1201400
+wandb: WARNING Symlinked 1 file into the W&B run directory; call wandb.save again to sync new files.
+wandb: updating run metadata
+wandb: uploading obs_rms_HalfCheetah-v5_lr0.003_ls-0.5_s2.npz; uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: uploading history steps 197-199, summary, console lines 197-201
+wandb: 
+wandb: Run history:
+wandb: actor_loss ▇▇▆▇▄▅█▇▅▅▄▅▃▄▂▄▄▆▃▅▄▅▅▁▅▅▇▅▃▅▇▅▅▅▇▇▆▁▄▅
+wandb:    entropy █████▇▇▇▇▇▆▆▅▅▅▅▅▅▄▄▄▄▄▄▃▃▃▃▃▃▂▂▂▂▂▂▂▁▁▁
+wandb:     ep_len ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:      epoch ▁▁▁▁▂▂▂▂▂▂▃▃▃▃▃▃▄▄▄▄▄▄▅▅▅▅▅▆▆▆▆▆▇▇▇▇▇▇▇█
+wandb:         ev ▁▃▄▅▇▇████████▇▅███▄▇▇██▇▃███▄████▃███▆▇
+wandb:  grad_norm ▂▂▂▁▁▂▂▃▂▃▃▃▃▄▃▄▃▂▄▂▅▄▃▅▃▃▄▇▆▅▅▅▆▆▇▆█▇▆▆
+wandb:         kl ▁▁▁▂▁▁▂▂▃▂▂▂▂▂▂▂▁▂▂▁▂▂▂▂▁▂▃▂▂▃▃▃▃▃▆▅█▇▅▇
+wandb: n_episodes ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:   ret_mean ▁▁▁▁▂▂▃▂▃▅▄▄▄▅▅▅▅▆▅▆▅▅▇▆▇▄▆▆▅▇▆▄▆▆█▇▆█▇▄
+wandb:    ret_std ▁▁▁▁▂▂▃▂▂▃▄▃▅▅▄▅▅▅▁▂▆▂▂▅▆▆▅▆▄▆▃▇▇▂▁█▅█▂▁
+wandb:         +3 ...
+wandb: 
+wandb: Run summary:
+wandb: actor_loss -0.01769
+wandb:    entropy 3.45341
+wandb:     ep_len 1000
+wandb:      epoch 199
+wandb:         ev 0.97192
+wandb:  grad_norm 0.43928
+wandb:         kl 0.02531
+wandb: n_episodes 6
+wandb:   ret_mean 2073.54096
+wandb:    ret_std 1078.24903
+wandb:         +3 ...
+wandb: 
+wandb: 🚀 View run vpg-halfchee-norm-gae-lr0.003-ls-0.5-b5000-s2 at: https://wandb.ai/xuzechen-university-of-california-berkeley/vpg-halfcheetah/runs/abru6y2u
+wandb: ⭐️ View project at: https://wandb.ai/xuzechen-university-of-california-berkeley/vpg-halfcheetah
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 1 other file(s)
+wandb: Find logs at: ./wandb/run-20260811_193721-abru6y2u/logs

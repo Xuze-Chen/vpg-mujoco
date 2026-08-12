@@ -1,0 +1,17 @@
+/Users/apple/Desktop/vpg-from-scratch/vpg_mujoco.py:141: UserWarning: Creating a tensor from a list of numpy.ndarrays is extremely slow. Please consider converting the list to a single numpy.ndarray with numpy.array() before converting to a tensor. (Triggered internally at /Users/runner/work/pytorch/pytorch/torch/csrc/utils/tensor_new.cpp:256.)
+  obs_t = torch.as_tensor(batch_obs, dtype=torch.float32)
+ep   0 | ret   -338.5 ±  60.8 | len 1000.0 | ent  5.514 | kl  0.0911 | vloss    43.18 | EV -0.003 | tstd    6.51 | gnorm    0.26
+ep   1 | ret   -271.7 ±  28.5 | len 1000.0 | ent  5.514 | kl  0.0417 | vloss    29.31 | EV  0.241 | tstd    6.40 | gnorm    0.30
+ep   2 | ret   -227.0 ±  87.2 | len 1000.0 | ent  5.506 | kl  0.0344 | vloss    43.54 | EV  0.260 | tstd    8.06 | gnorm    0.29
+ep   3 | ret   -289.3 ±  52.8 | len 1000.0 | ent  5.499 | kl  0.0198 | vloss    34.16 | EV  0.409 | tstd    8.05 | gnorm    0.30
+ep   4 | ret   -313.1 ±  51.2 | len 1000.0 | ent  5.489 | kl  0.0237 | vloss    31.55 | EV  0.506 | tstd    8.31 | gnorm    0.28
+ep   5 | ret   -277.1 ±  39.4 | len 1000.0 | ent  5.480 | kl  0.0235 | vloss    22.07 | EV  0.616 | tstd    8.12 | gnorm    0.30
+ep   6 | ret   -283.2 ±  46.8 | len 1000.0 | ent  5.468 | kl  0.0186 | vloss    26.17 | EV  0.632 | tstd    8.73 | gnorm    0.28
+ep   7 | ret   -282.1 ±  48.2 | len 1000.0 | ent  5.458 | kl  0.0249 | vloss    16.95 | EV  0.690 | tstd    7.68 | gnorm    0.31
+ep   8 | ret   -251.3 ±  40.0 | len 1000.0 | ent  5.447 | kl  0.0153 | vloss    22.18 | EV  0.616 | tstd    7.94 | gnorm    0.33
+ep   9 | ret   -210.2 ±  38.1 | len 1000.0 | ent  5.435 | kl  0.0172 | vloss    22.21 | EV  0.635 | tstd    8.13 | gnorm    0.33
+ep  10 | ret   -212.1 ±  25.6 | len 1000.0 | ent  5.425 | kl  0.0157 | vloss    22.37 | EV  0.602 | tstd    7.82 | gnorm    0.32
+ep  11 | ret   -253.8 ±  45.3 | len 1000.0 | ent  5.414 | kl  0.0175 | vloss    16.22 | EV  0.572 | tstd    6.49 | gnorm    0.38
+ep  12 | ret   -198.4 ±  68.2 | len 1000.0 | ent  5.402 | kl  0.0125 | vloss    14.96 | EV  0.695 | tstd    7.60 | gnorm    0.30
+ep  13 | ret   -161.0 ±  70.3 | len 1000.0 | ent  5.389 | kl  0.0160 | vloss    22.72 | EV  0.701 | tstd    9.47 | gnorm    0.29
+ep  14 | ret   -229.7 ±  28.2 | len 1000.0 | ent  5.376 | kl  0.0138 | vloss    33.36 | EV  0.595 | tstd    9.69 | gnorm    0.30
